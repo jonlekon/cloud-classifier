@@ -1,0 +1,15 @@
+/data/
+/models/
+/results/
+__pycache__/
+*.pyc
+.venv/
+/data/
+/models/
+/results/
+__pycache__/
+*.pyc
+.venv/
+
+__pycache__/
+*.pyc
