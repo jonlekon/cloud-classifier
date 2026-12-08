@@ -2,6 +2,10 @@
 
 `cloud-classifier` segmentiert Wolken auf Meteosat‑11-Aufnahmen über Westdeutschland. Aus vier Satellitenkanälen schätzt das Modell für jeden Pixel eine Wolkenwahrscheinlichkeit und erzeugt daraus eine binäre Maske. Das Projekt untersucht, ob ein CNN mit räumlichem Kontext Wolken besser erkennt als eine logistische Regression, die jeden Pixel einzeln bewertet.
 
+![Wolkensegmentierung über Westdeutschland am 18. Mai 2020](docs/classifier_2020_05_18.png)
+
+*Vergleich der logistischen Regression und des CNN. Contains modified EUMETSAT Meteosat data and products (2026).*
+
 Auf vier zusätzlichen Testtagen erreicht die logistische Regression **0,9484 Wolken-IoU** und einen **Brier-Score von 0,0270**. Sie erzielt damit in dieser Versuchsreihe bessere Ergebnisse als beide CNN-Varianten.
 
 ## Daten und Aufbereitung
