@@ -1,6 +1,6 @@
 # cloud-classifier
 
-`cloud-classifier` segmentiert Wolken auf Meteosat‑11-Aufnahmen über Westdeutschland. Aus vier Satellitenkanälen schätzt das Modell für jeden Pixel eine Wolkenwahrscheinlichkeit und erzeugt daraus eine binäre Maske. Das Projekt untersucht, ob ein CNN mit räumlichem Kontext Wolken besser erkennt als eine logistische Regression, die jeden Pixel einzeln bewertet.
+`cloud-classifier` segmentiert Wolken auf Meteosat‑11-Aufnahmen über Westdeutschland. Aus vier Satellitenkanälen schätzt das Modell für jeden Pixel eine Wolkenwahrscheinlichkeit und erzeugt daraus eine binäre Maske. Das Projekt untersucht, ob ein CNN mit räumlichem Kontext Wolken besser erkennt als eine logistische Regression, die jeden Pixel einzeln bewertet.[^ki]
 
 ![Wolkensegmentierung über Westdeutschland am 18. Mai 2020](docs/classifier_2020_05_18.png)
 
@@ -115,3 +115,5 @@ Die Quellenangabe für die Vergleichsgrafik vom 18. Mai 2020 gehört direkt unte
 CLM ist unter **CC BY 4.0** ausgewiesen. Gib beim Teilen EUMETSAT als Quelle, einen Lizenzlink und die Änderungen an. Hier sind das der Zuschnitt, der räumliche Abgleich und die binäre Kodierung der Maske. Für SEVIRI-Dateien gelten die Bedingungen der konkret bezogenen Produkte. EUMETSAT unterscheidet zwischen frei weitergebbaren *Core Data* und *Recommended Data* mit Einschränkungen bei der Weitergabe numerischer Originaldaten. Die Datenquellen sind hier verlinkt, damit sich die Szenen über den ursprünglichen Zugang beziehen lassen. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [EUMETSAT Data Policy, Artikel 4–6](https://www-cdn.eumetsat.int/files/2026-02/44253%20-%20Basic%20Documents.pdf#page=210)
 
 Beim Zenodo-Beispiel weist der Datensatzeintrag CC BY 4.0 aus. Die CMA-Datei verweist in ihren Metadaten auf die EUMETSAT-Nutzungsbedingungen. [Zenodo-Datensatz](https://doi.org/10.5281/zenodo.3706415)
+
+[^ki]: Dieses Projekt entstand mit Unterstützung von ChatGPT bei der Implementierung, Fehlersuche und Dokumentation. Ich habe die Experimente lokal ausgeführt, die Ergebnisse geprüft und die Vorhersagefehler anhand der Satellitenbilder untersucht.
